@@ -1,0 +1,1 @@
+Aim: Write a program matrix multiplication using the concept of 2D array
